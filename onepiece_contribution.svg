@@ -7690,7 +7690,8 @@
   <rect x="781" y="139" width="10" height="10" rx="2" class="lvl1" />
   <rect x="781" y="153" width="10" height="10" rx="2" class="empty" />
   <rect x="795" y="69" width="10" height="10" rx="2" class="empty" />
-  <rect x="795" y="83" width="10" height="10" rx="2" class="empty" />
+  <rect x="795" y="83" width="10" height="10" rx="2" class="lvl4" />
+  <rect x="795" y="97" width="10" height="10" rx="2" class="lvl1" />
   <g class="cal" shape-rendering="geometricPrecision">
     <text x="67" y="67">Dec</text>
     <text x="123" y="67">Jan</text>
@@ -7714,112 +7715,121 @@
     <text x="64" y="161.6" text-anchor="end">Sat</text>
   </g>
   <style>
-    @keyframes meat-fade-0 { 0%, 7.7% { opacity: 1; } 10.7%, 100% { opacity: 0; } }
+    @keyframes meat-fade-0 { 0%, 7.9% { opacity: 1; } 10.9%, 100% { opacity: 0; } }
     #meat-pop-0 { animation: meat-fade-0 20s linear infinite; }
-    @keyframes meat-fade-1 { 0%, 12.2% { opacity: 1; } 15.2%, 100% { opacity: 0; } }
+    @keyframes meat-fade-1 { 0%, 12.5% { opacity: 1; } 15.5%, 100% { opacity: 0; } }
     #meat-pop-1 { animation: meat-fade-1 20s linear infinite; }
-    @keyframes meat-fade-2 { 0%, 27.6% { opacity: 1; } 30.6%, 100% { opacity: 0; } }
+    @keyframes meat-fade-2 { 0%, 28.4% { opacity: 1; } 31.4%, 100% { opacity: 0; } }
     #meat-pop-2 { animation: meat-fade-2 20s linear infinite; }
-    @keyframes meat-fade-3 { 0%, 41.7% { opacity: 1; } 44.7%, 100% { opacity: 0; } }
+    @keyframes meat-fade-3 { 0%, 42.9% { opacity: 1; } 45.9%, 100% { opacity: 0; } }
     #meat-pop-3 { animation: meat-fade-3 20s linear infinite; }
-    @keyframes meat-fade-4 { 0%, 46.3% { opacity: 1; } 49.3%, 100% { opacity: 0; } }
+    @keyframes meat-fade-4 { 0%, 47.5% { opacity: 1; } 50.5%, 100% { opacity: 0; } }
     #meat-pop-4 { animation: meat-fade-4 20s linear infinite; }
-    @keyframes meat-fade-5 { 0%, 50.8% { opacity: 1; } 53.8%, 100% { opacity: 0; } }
+    @keyframes meat-fade-5 { 0%, 52.1% { opacity: 1; } 55.1%, 100% { opacity: 0; } }
     #meat-pop-5 { animation: meat-fade-5 20s linear infinite; }
-    @keyframes meat-fade-6 { 0%, 61.2% { opacity: 1; } 64.2%, 100% { opacity: 0; } }
+    @keyframes meat-fade-6 { 0%, 62.8% { opacity: 1; } 65.8%, 100% { opacity: 0; } }
     #meat-pop-6 { animation: meat-fade-6 20s linear infinite; }
-    @keyframes meat-fade-7 { 0%, 68.0% { opacity: 1; } 71.0%, 100% { opacity: 0; } }
+    @keyframes meat-fade-7 { 0%, 69.9% { opacity: 1; } 72.9%, 100% { opacity: 0; } }
     #meat-pop-7 { animation: meat-fade-7 20s linear infinite; }
-    @keyframes meat-fade-8 { 0%, 69.1% { opacity: 1; } 72.1%, 100% { opacity: 0; } }
+    @keyframes meat-fade-8 { 0%, 71.0% { opacity: 1; } 74.0%, 100% { opacity: 0; } }
     #meat-pop-8 { animation: meat-fade-8 20s linear infinite; }
-    @keyframes meat-fade-9 { 0%, 72.4% { opacity: 1; } 75.4%, 100% { opacity: 0; } }
+    @keyframes meat-fade-9 { 0%, 74.3% { opacity: 1; } 77.3%, 100% { opacity: 0; } }
     #meat-pop-9 { animation: meat-fade-9 20s linear infinite; }
-    @keyframes meat-fade-10 { 0%, 79.9% { opacity: 1; } 82.9%, 100% { opacity: 0; } }
+    @keyframes meat-fade-10 { 0%, 82.1% { opacity: 1; } 85.1%, 100% { opacity: 0; } }
     #meat-pop-10 { animation: meat-fade-10 20s linear infinite; }
-    @keyframes meat-fade-11 { 0%, 79.9% { opacity: 1; } 82.9%, 100% { opacity: 0; } }
+    @keyframes meat-fade-11 { 0%, 82.1% { opacity: 1; } 85.1%, 100% { opacity: 0; } }
     #meat-pop-11 { animation: meat-fade-11 20s linear infinite; }
+    @keyframes meat-fade-12 { 0%, 90.3% { opacity: 1; } 93.3%, 100% { opacity: 0; } }
+    #meat-pop-12 { animation: meat-fade-12 20s linear infinite; }
   </style>
   <g id="meat-pop-0" opacity="1" transform="translate(109.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.077;0.107;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.079;0.109;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.077;0.107;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.079;0.109;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-1" opacity="1" transform="translate(165.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.122;0.152;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.125;0.155;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.122;0.152;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.125;0.155;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-2" opacity="1" transform="translate(305.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.276;0.306;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.284;0.314;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.276;0.306;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.284;0.314;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-3" opacity="1" transform="translate(417.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.417;0.447;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.429;0.459;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.417;0.447;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.429;0.459;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-4" opacity="1" transform="translate(473.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.463;0.493;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.475;0.505;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.463;0.493;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.475;0.505;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-5" opacity="1" transform="translate(529.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.508;0.538;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.521;0.551;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.508;0.538;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.521;0.551;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-6" opacity="1" transform="translate(627.0, 109.52727272727275)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.612;0.642;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.628;0.658;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.612;0.642;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.628;0.658;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-7" opacity="1" transform="translate(683.0, 126.36363636363636)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.680;0.710;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.699;0.729;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.680;0.710;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.699;0.729;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-8" opacity="1" transform="translate(697.0, 84.36363636363636)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.691;0.721;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.710;0.740;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.691;0.721;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.710;0.740;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-9" opacity="1" transform="translate(725.0, 84.36363636363636)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.724;0.754;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.743;0.773;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.724;0.754;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.743;0.773;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-10" opacity="1" transform="translate(753.0, 84.36363636363636)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.799;0.829;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.821;0.851;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.799;0.829;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.821;0.851;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
   <g id="meat-pop-11" opacity="1" transform="translate(753.0, 126.36363636363636)">
-    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.799;0.829;1" dur="20s" repeatCount="indefinite" />
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.821;0.851;1" dur="20s" repeatCount="indefinite" />
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.799;0.829;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.821;0.851;1" dur="20s" repeatCount="indefinite" />
+      <use href="#meat" x="0" y="0" />
+    </g>
+  </g>
+  <g id="meat-pop-12" opacity="1" transform="translate(795.0, 84.36363636363636)">
+    <animate attributeName="opacity" attributeType="CSS" values="1;1;0;0" keyTimes="0;0.903;0.933;1" dur="20s" repeatCount="indefinite" />
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.903;0.933;1" dur="20s" repeatCount="indefinite" />
       <use href="#meat" x="0" y="0" />
     </g>
   </g>
@@ -8560,7 +8570,7 @@
     <rect x="817.0000" y="40.0000" width="35.1200" height="1.1200" fill="#4a2810" />
   </g>
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,131.8; 0,131.8" keyTimes="0;0.926;0.976;1" dur="20s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,131.8; 0,131.8" keyTimes="0;0.923;0.975;1" dur="20s" repeatCount="indefinite" />
     <use href="#lookout" x="826.31" y="10.000000000000004" />
   </g>
   <g id="helm" shape-rendering="crispEdges">
@@ -8596,7 +8606,7 @@
     <rect x="917.0000" y="157.0000" width="3.1200" height="1.1200" fill="#4a2810" />
     <use href="#wheel" x="898" y="128" />
   </g>
-  <path id="parkour-path" d="M 18.5 141.8 L 18.5 106.8 Q 42.8 81.8 67.0 141.8 L 81.0 141.8 L 95.0 141.8 Q 102.0 91.8 109.0 116.8 Q 116.0 91.8 123.0 141.8 L 137.0 141.8 L 151.0 141.8 Q 158.0 91.8 165.0 116.8 Q 172.0 91.8 179.0 141.8 L 193.0 141.8 Q 200.0 88.8 207.0 113.8 Q 214.0 18.8 221.0 43.8 Q 228.0 18.8 235.0 85.8 L 249.0 85.8 Q 256.0 60.8 263.0 141.8 L 277.0 141.8 L 291.0 141.8 Q 298.0 91.8 305.0 116.8 Q 312.0 91.8 319.0 141.8 L 333.0 141.8 Q 340.0 88.8 347.0 113.8 Q 354.0 18.8 361.0 43.8 Q 368.0 18.8 375.0 141.8 L 389.0 141.8 L 403.0 141.8 Q 410.0 91.8 417.0 116.8 Q 424.0 91.8 431.0 141.8 L 445.0 141.8 L 459.0 141.8 Q 466.0 91.8 473.0 116.8 Q 480.0 91.8 487.0 141.8 L 501.0 141.8 L 515.0 141.8 Q 522.0 91.8 529.0 116.8 Q 536.0 91.8 543.0 141.8 L 557.0 141.8 Q 564.0 60.8 571.0 85.8 Q 578.0 60.8 585.0 141.8 L 599.0 141.8 L 613.0 141.8 Q 620.0 91.8 627.0 116.8 Q 634.0 91.8 641.0 141.8 L 655.0 141.8 L 669.0 141.8 Q 676.0 18.8 683.0 43.8 Q 690.0 18.8 697.0 57.8 L 711.0 57.8 Q 718.0 18.8 725.0 43.8 Q 732.0 18.8 739.0 141.8 Q 746.0 32.8 753.0 57.8 Q 760.0 32.8 767.0 141.8 Q 774.0 74.8 781.0 99.8 Q 788.0 74.8 795.0 141.8 Q 818.0 -26.0 841.0 10.0 L 841.0 141.8 L 905.0 141.8" fill="none" stroke="none" />
+  <path id="parkour-path" d="M 18.5 141.8 L 18.5 106.8 Q 42.8 81.8 67.0 141.8 L 81.0 141.8 L 95.0 141.8 Q 102.0 91.8 109.0 116.8 Q 116.0 91.8 123.0 141.8 L 137.0 141.8 L 151.0 141.8 Q 158.0 91.8 165.0 116.8 Q 172.0 91.8 179.0 141.8 L 193.0 141.8 Q 200.0 88.8 207.0 113.8 Q 214.0 18.8 221.0 43.8 Q 228.0 18.8 235.0 85.8 L 249.0 85.8 Q 256.0 60.8 263.0 141.8 L 277.0 141.8 L 291.0 141.8 Q 298.0 91.8 305.0 116.8 Q 312.0 91.8 319.0 141.8 L 333.0 141.8 Q 340.0 88.8 347.0 113.8 Q 354.0 18.8 361.0 43.8 Q 368.0 18.8 375.0 141.8 L 389.0 141.8 L 403.0 141.8 Q 410.0 91.8 417.0 116.8 Q 424.0 91.8 431.0 141.8 L 445.0 141.8 L 459.0 141.8 Q 466.0 91.8 473.0 116.8 Q 480.0 91.8 487.0 141.8 L 501.0 141.8 L 515.0 141.8 Q 522.0 91.8 529.0 116.8 Q 536.0 91.8 543.0 141.8 L 557.0 141.8 Q 564.0 60.8 571.0 85.8 Q 578.0 60.8 585.0 141.8 L 599.0 141.8 L 613.0 141.8 Q 620.0 91.8 627.0 116.8 Q 634.0 91.8 641.0 141.8 L 655.0 141.8 L 669.0 141.8 Q 676.0 18.8 683.0 43.8 Q 690.0 18.8 697.0 57.8 L 711.0 57.8 Q 718.0 18.8 725.0 43.8 Q 732.0 18.8 739.0 141.8 Q 746.0 32.8 753.0 57.8 Q 760.0 32.8 767.0 141.8 Q 774.0 74.8 781.0 99.8 Q 788.0 32.8 795.0 57.8 Q 818.0 -26.0 841.0 10.0 L 841.0 141.8 L 905.0 141.8" fill="none" stroke="none" />
   <use href="#runner">
     <animateMotion dur="20s" repeatCount="indefinite"><mpath href="#parkour-path"/></animateMotion>
   </use>
